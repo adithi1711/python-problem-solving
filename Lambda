@@ -1,0 +1,5 @@
+class Solution:
+    def square(self, n: int) -> int:
+        # code here
+        a=lambda n:n**2
+        return a(n)

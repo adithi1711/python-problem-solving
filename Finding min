@@ -1,0 +1,14 @@
+class Solution:
+    def findMin(self, a: int, b: int) -> int:
+        c=a+b
+        d=a-b
+        f=a*b
+        try:
+            g=a//b
+        except ZeroDivisionError as e:
+            g=None
+        x=[c,d,f]
+        if g!=None:
+            x.append(g)
+        return min(x)
+           
